@@ -1,20 +1,20 @@
 class Vector < Formula
   desc "AI-native Rust browser runtime for agentic browsing, Playwright healing, and QA audits"
   homepage "https://github.com/rufatazizzade/vector"
-  version "0.7.2"
+  version "0.7.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rufatazizzade/vector/releases/download/v0.7.2/vector-macos-arm64.tar.gz"
-      sha256 "b805a32890bee870d73c738e6e917d70a3cabf5a7fce9846f8046f1d82e41be1"
+      url "https://github.com/rufatazizzade/vector/releases/download/v0.7.3/vector-macos-arm64.tar.gz"
+      sha256 "e8e0763d1c74375128716af48083b81c45a2a2ed1093af07ebacd7dabd0abb17"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/rufatazizzade/vector/releases/download/v0.7.2/vector-linux-x64.tar.gz"
-      sha256 "bd640157bc87ae0936ae6b8dd6d7ab22cb9f505f74436c909bf162fda660fc6f"
+      url "https://github.com/rufatazizzade/vector/releases/download/v0.7.3/vector-linux-x64.tar.gz"
+      sha256 "854511deafc0cb5d790efe4b4b839e56d5d4c20424699cf2504a43d3109c80fe"
     end
   end
 
